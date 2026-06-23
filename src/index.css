@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Nunito:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Nunito", system-ui, sans-serif;
+  
+  --color-warm-bg: #F5F2F9;
+  --color-warm-card: #FFFFFF;
+  --color-warm-text: #31273B;
+  --color-warm-accent: #AF5B86;
+  --color-warm-forest: #593E7D;
+  --color-warm-sage: #EDE5F5;
+  --color-warm-tan: #E4DAF0;
+}
+
+/* Warm theme background and custom transitions */
+body {
+  background-color: #F5F2F9;
+  color: #31273B;
+  font-family: "Nunito", system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+/* Custom organic-feeling cards & buttons */
+.cozy-card {
+  background-color: #ffffff;
+  border: 1.5px solid #E4DAF0;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(49, 39, 59, 0.03);
+  transition: all 0.2s ease-in-out;
+}
+
+.cozy-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(49, 39, 59, 0.05);
+  border-color: #C7B9DB;
+}
+
+.cozy-button-primary {
+  background-color: #593E7D;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.cozy-button-primary:hover {
+  background-color: #483066;
+  transform: translateY(-1px);
+}
+
+.cozy-button-secondary {
+  background-color: #ffffff;
+  color: #31273B;
+  border: 1.5px solid #E4DAF0;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.cozy-button-secondary:hover {
+  background-color: #F5F2F9;
+  border-color: #C7B9DB;
+}
+
+/* Flashcard Flip Animation Classes */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Custom animations */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.02);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}

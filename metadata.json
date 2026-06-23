@@ -1,0 +1,6 @@
+{
+  "name": "FinancIQ",
+  "description": "A warm, inviting personal finance education and coaching platform with dynamic learning maps, smart health assessments, daily tips, flashcards, and news decoder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
